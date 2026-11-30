@@ -6,7 +6,7 @@ import { greatVibes } from "@/app/fonts";
 import { saira } from "@/app/fonts";
 import BlackRubiksCube from "@/components/BlackRubiksCube";
 import { useRef } from "react";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 // import BlackGlobe from "@/Comonents/BlackGlobe";
@@ -258,7 +258,8 @@ const AboutCards = () => {
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mt-3">
                 Interfaces
-                <br />
+              </h1>
+              <h1 className={`${greatVibes.className} text-5xl  opacity-55`}>
                 you can feel
               </h1>
 
@@ -269,35 +270,78 @@ const AboutCards = () => {
 
             {/* Right Side */}
             <div className="flex-1">
-              <h2 className="text-sm tracking-widest text-gray-500 font-semibold">
+              <h2 className=" flex justify-end text-sm tracking-widest text-gray-500 font-semibold">
                 PHILOSOPHY
               </h2>
+              <Tabs defaultValue="account" className="w-full">
+                <TabsList>
+                  <TabsTrigger
+                    className="border border-gray-300 rounded-4xl px-3 py-2 "
+                    value="account"
+                  >
+                    Motion
+                  </TabsTrigger>
+                  <TabsTrigger
+                    className="border border-gray-300 rounded-4xl px-2 py-2 "
+                    value="password"
+                  >
+                    Type
+                  </TabsTrigger>
+                  <TabsTrigger
+                    className="border border-gray-300 rounded-4xl px-1.5 py-2 "
+                    value="profile"
+                  >
+                    Feedback
+                  </TabsTrigger>
+                  <TabsTrigger
+                    className="border border-gray-300 rounded-4xl px-1.5 py-2 "
+                    value="settings"
+                  >
+                    Craft
+                  </TabsTrigger>
+                </TabsList>
 
-                 <Tabs defaultValue="account" className="w-full">
-  <TabsList>
-    <TabsTrigger value="account">Account</TabsTrigger>
-    <TabsTrigger value="password">Password</TabsTrigger>
-    <TabsTrigger value="profile">Profile</TabsTrigger>
-    <TabsTrigger value="settings">Settings</TabsTrigger>
-  </TabsList>
+                <TabsContent
+                  value="account"
+                  className="tab-content p-4 text-right"
+                >
+                  <h3 className="font-bold"> Micro-interactions </h3>
+                  <p className="text-[12px] text-gray-500">
+                    Subtle movement that confirms intent — never distracting.
+                  </p>
+                </TabsContent>
 
-  <TabsContent value="account">
-    Make changes to your account here.
-  </TabsContent>
+                <TabsContent
+                  value="password"
+                  className="tab-content p-4 text-right"
+                >
+                  <h3 className="font-bold">Typography</h3>
+                  <p className="text-[12px] text-gray-500">
+                    Clean hierarchy and rhythm for effortless scanning.
+                  </p>
+                </TabsContent>
 
-  <TabsContent value="password">
-    Change your password here.
-  </TabsContent>
+                <TabsContent
+                  value="profile"
+                  className="tab-content p-4 text-right"
+                >
+                  <h3 className="font-bold">Responsiveness</h3>
+                  <p className="text-[12px] text-gray-500">
+                    Every hover, click, and focus gets a crisp response.
+                  </p>
+                </TabsContent>
 
-  <TabsContent value="profile">
-    Update your profile information here.
-  </TabsContent>
-
-  <TabsContent value="settings">
-    Manage your settings here.
-  </TabsContent>
-</Tabs>
-             
+                <TabsContent
+                  value="settings"
+                  className="tab-content  p-4 text-right"
+                >
+                  <h3 className="font-bold"> Attention to detail </h3>
+                  <p className="text-[12px] text-gray-500">
+                    Polish lives in the edges: spacing, timing, and states.
+                  </p>
+                  ``
+                </TabsContent>
+              </Tabs>
             </div>
           </div>
         </div>
@@ -365,7 +409,7 @@ const AboutCards = () => {
       </div>
 
       <div className="flex flex-col lg:flex-row gap-8 my-8 px-4">
-        <div className="flex-1 min-h-100 rounded-3xl border border-gray-200 shadow-[inset_0_0_160px_rgba(0,0,0,0.15)] p-6 sm:p-8 flex flex-col">
+        <div className=" relative flex-1 min-h-100 max-h-155 rounded-3xl border border-gray-200 shadow-[inset_0_0_160px_rgba(0,0,0,0.15)] p-6 sm:p-8 flex flex-col overflow-hidden">
           <h2 className="text-sm sm:text-base tracking-widest text-gray-500 font-semibold">
             AVAILABLE GLOBALLY
           </h2>
@@ -375,6 +419,7 @@ const AboutCards = () => {
             <br />
             time zones
           </h1>
+          <Image className="absolute top-50 left-10" src="/earth.webp" alt="Earth" width={300} height={300}  />
 
           <div className="flex flex-col gap-4 items-start sm:items-end mt-auto pt-8">
             <button className="px-6 py-3 rounded-full bg-black text-white hover:bg-green-700 transition">
@@ -411,22 +456,23 @@ const AboutCards = () => {
               style={{ rotate: smoothLeftRotate }}
               className="-translate-x-5 translate-y-8 z-10"
             >
-              <Image
-                src="/iphone.png"
-                alt="Left Phone"
-                width={150}
-                height={200}
-                className="
-                  drop-shadow-2xl
-                  w-20 sm:w-24 md:w-28 lg:w-36 xl:w-40
-                  h-auto
-      
-    "
-              />
+          
+  
+  <Image
+   
+             src="/leftdualphone.png"
+    alt="Left Phone"
+    width={150}
+    height={200}
+    className="drop-shadow-2xl w-20 sm:w-24 md:w-28 lg:w-36 xl:w-40 h-auto"
+  />
+
+
+ 
             </motion.div>
 
             <Image
-              src="/iphone.png"
+                src="/middledualphone.png"
               alt="Center Phone"
               width={150}
               height={200}
@@ -440,7 +486,7 @@ const AboutCards = () => {
               className="translate-x-5 translate-y-8 z-10"
             >
               <Image
-                src="/iphone.png"
+               src="/rightdualphone.png"
                 alt="Right Phone"
                 width={150}
                 height={200}
