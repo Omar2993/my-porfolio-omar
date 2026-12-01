@@ -45,11 +45,15 @@ const ProjectShowcase = () => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             setActiveIndex(Number(entry.target.dataset.index));
+
+            entry.target.classList.add("is-visible");
+          } else {
+            entry.target.classList.remove("is-visible");
           }
         });
       },
       {
-        threshold: 0.1,
+        threshold: 0.15,
       },
     );
 
@@ -89,18 +93,19 @@ const ProjectShowcase = () => {
           min-w-60 
           lg:w-2/5 
           lg:sticky 
-          lg:top-24 
+          lg:top-35 
+          lg:left-30 
           self-start 
           h-fit
           "
         >
           <h2
             className="
-            text-3xl 
-            sm:text-4xl 
-            lg:text-5xl 
+            text-2xl 
+            sm:text-3xl 
+            lg:text-4xl 
             font-bold 
-            mb-4
+            mb-3
             "
           >
             {activeProject.title}
@@ -108,17 +113,17 @@ const ProjectShowcase = () => {
 
           <p
             className="
-            mb-6 
+            mb-2
             text-sm 
             sm:text-base 
             text-gray-300 
-            leading-7
+         
             "
           >
             {activeProject.description}
           </p>
 
-          <ul className="list-disc pl-5 space-y-2">
+          <ul className="list-disc pl-5 ">
             {activeProject.features.map((feature, i) => (
               <li
                 key={`${activeProject.title}-${i}`}
@@ -149,15 +154,22 @@ const ProjectShowcase = () => {
               <span
                 key={`${activeProject.title}-${i}`}
                 className="
-      px-3
-      py-1.5
-      sm:px-4
-      sm:py-2
-      text-xs
-      sm:text-sm
+      px-3 py-1.5
+      sm:px-4 sm:py-2
+      text-xs sm:text-sm
       rounded-full
-      border
-      border-white/20
+
+      border border-gray-300/40
+      bg-white/90
+      text-black
+
+      shadow-sm
+      hover:shadow-[0_4px_15px_rgba(0,0,0,0.12)]
+
+      transition-all duration-300 ease-out
+      hover:scale-[1.04]
+      hover:border-gray-400
+      hover:bg-white
 
       opacity-0
       translate-y-3
@@ -173,7 +185,7 @@ const ProjectShowcase = () => {
           </div>
         </div>
 
-        <ScrollProgress 
+        <ScrollProgress
           progress={progress}
           total={projects.length}
           activeIndex={activeIndex}
@@ -249,11 +261,25 @@ const ProjectShowcase = () => {
       lg:h-45
       rounded-lg
       lg:rounded-3xl
-      bg-linear-to-bl
-      ${project.color}
+      
       overflow-hidden
       relative
     `}
+                    style={{
+                      backgroundImage: `
+    radial-gradient(
+      ellipse at 85% 10%,
+      ${project.glow} 0%,
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 12% 85%,
+      ${project.glow} 0%,
+      transparent 42%
+    ),
+    ${project.color}
+  `,
+                    }}
                   >
                     <Image
                       src="/iphone.png"
@@ -266,7 +292,8 @@ const ProjectShowcase = () => {
         left-1/2
         -translate-x-1/2
         w-24
-        lg:w-35
+        lg:w-35 
+        top-7
       "
                     />
                   </div>
@@ -284,25 +311,39 @@ const ProjectShowcase = () => {
       lg:h-94
       rounded-lg
       lg:rounded-3xl
-      bg-linear-to-br
-      ${project.color}
       overflow-hidden
       relative
     `}
+                    style={{
+                      backgroundImage: `
+                    radial-gradient(
+                      ellipse at 85% 10%,
+                      ${project.glow} 0%,
+                      transparent 48%
+                    ),
+                    radial-gradient(
+                      ellipse at 12% 85%,
+                      ${project.glow} 0%,
+                      transparent 42%
+                    ),
+                    ${project.color}
+                  `,
+                    }}
                   >
                     <Image
                       src="/ipad.png"
                       width={300}
                       height={600}
                       alt="iPad"
-                      className="
-        absolute
-        top-0
-        left-1/2
-        -translate-x-1/2
-        w-[85%]
-        sm:w-[80%]
-      "
+                                  className="
+                    absolute
+                    top-25
+                    left-1/2
+                    -translate-x-1/2
+                    w-[85%]
+                    sm:w-[80%]
+                    lg:w-[95%]
+                  "
                     />
                   </div>
 
@@ -317,11 +358,24 @@ const ProjectShowcase = () => {
       lg:h-45
       rounded-lg
       lg:rounded-3xl
-      bg-linear-to-br
-      ${project.color}
       overflow-hidden
       relative
     `}
+                    style={{
+                      backgroundImage: `
+                    radial-gradient(
+                      ellipse at 85% 10%,
+                      ${project.glow} 0%,
+                      transparent 48%
+                    ),
+                    radial-gradient(
+                      ellipse at 12% 85%,
+                      ${project.glow} 0%,
+                      transparent 42%
+                    ),
+                    ${project.color}
+                  `,
+                    }}
                   >
                     <Image
                       src="/iphone.png"
@@ -329,13 +383,14 @@ const ProjectShowcase = () => {
                       height={300}
                       alt="iPhone"
                       className="
-        absolute
-        bottom-0
-        left-1/2
-        -translate-x-1/2
-        w-24
-        lg:w-35
-      "
+                      absolute
+                      bottom-0
+                      left-1/2
+                      -translate-x-1/2
+                      w-24
+                        lg:w-35 
+                      top-7   
+                    "
                     />
                   </div>
                 </div>

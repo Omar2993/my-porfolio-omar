@@ -296,6 +296,28 @@ a[href] {
 .tab-content {
   animation: slideFadeIn 0.4s ease-in-out;
 }
+
+
+
+
+
+
+
+/* Project Reveal Animation */
+.project-item {
+  opacity: 0;
+  transform: translateY(40px) scale(0.97);
+
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-item.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
 /*     
 .page-transition {
   min-height: 100vh;

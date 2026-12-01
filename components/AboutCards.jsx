@@ -256,7 +256,9 @@ const AboutCards = () => {
                 DETAILS-DRIVEN UI
               </p>
 
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mt-3">
+              <h1
+                className={`${archivoBlack.className} text-3xl sm:text-4xl lg:text-4xl font-bold leading-tight mt-3`}
+              >
                 Interfaces
               </h1>
               <h1 className={`${greatVibes.className} text-5xl  opacity-55`}>
@@ -346,30 +348,54 @@ const AboutCards = () => {
           </div>
         </div>
         {/* Box 3 */}
-        <div className="md:col-span-1 rounded-3xl border border-gray-200 p-6 sm:p-8 min-h-100 shadow-[inset_0_0_160px_rgba(0,0,0,0.07)]">
-          <div className="flex flex-col justify-between h-full gap-8">
+        <div className=" group md:col-span-1 rounded-3xl border border-gray-200 p-6 sm:p-8 min-h-100 shadow-[inset_0_0_160px_rgba(0,0,0,0.07)]">
+          <div className="flex  flex-col justify-between h-full gap-8">
             {/* Top Section */}
-            <div className="flex flex-col gap-6">
-              <div className="flex">
-                <div className="logo w-12 h-12 rounded-full bg-black"></div>
+            <div className=" flex flex-col gap-1">
+              <div className="flex items-center gap-4">
+                {/* Hover Green Glow Scale circle */}
+                <a
+                  href="#"
+                  aria-label="Explore"
+                  className="relative flex h-[26.4px] w-[26.4px] items-center justify-center rounded-full border border-green-500/20  bg-white transition-all duration-500 ease-out group-hover:scale-110 group-hover:border-transparent group-hover:shadow-[0_10px_30px_-10px_rgba(34,197,94,0.5),0_5px_15px_rgba(16,185,129,0.4)] active:scale-105"
+                >
+                  {/* Gradient Border */}
+                  <span className="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-br from-green-500 to-emerald-400 p-[2px] opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+                    <span className="block h-full w-full rounded-full bg-mist-200" />
+                  </span>
 
-                <div className="border rounded-2xl px-4 py-1 w-fit">
-                  <h2 className="text-xs sm:text-base font-semibold">
+                  {/* Blurred Shadow */}
+                  <span className="pointer-events-none absolute inset-0 -z-10 rounded-full bg-gradient-to-br from-green-500/30 to-emerald-400/30 opacity-0 blur-[15px] transition-all duration-500 group-hover:scale-125 group-hover:opacity-100" />
+                </a>
+
+                <div className="flex  items-center border rounded-4xl px-5 py-1 w-fit">
+                  <div className="flex items-center gap-2 ">
+                    <span className="relative flex h-[10px] w-[10px]">
+                      <span className="absolute inset-0 animate-[ping_1.6s_cubic-bezier(0,0,0.2,1)_infinite] rounded-full bg-[#9ee92e] opacity-75 scale-150" />
+                      <span className="relative h-[10px] w-[10px] rounded-full bg-[#96dd2a]" />
+                    </span>
+                
+                  <h2 className="text-sm sm:text-xs font-semibold">
                     Available for
                     <br />
                     work
                   </h2>
+                    </div>
                 </div>
               </div>
-
               {/* Main SEO Heading */}
-              <h1 className="text-3xl sm:text-4xl lg:text-2xl font-bold leading-tight">
+              <h1
+                className={` ${archivoBlack.className} text-3xl font-bold leading-8 `}
+              >
                 Let's build
                 <br />
                 something
-                <br />
-                that actually works.
               </h1>
+              <h2
+                className={` ${greatVibes.className} text-3xl font-bold leading-8`}
+              >
+                that actually works.
+              </h2>
             </div>
 
             {/* Bottom Section */}
@@ -419,7 +445,13 @@ const AboutCards = () => {
             <br />
             time zones
           </h1>
-          <Image className="absolute top-50 left-10" src="/earth.webp" alt="Earth" width={300} height={300}  />
+          <Image
+            className="absolute top-50 left-10"
+            src="/earth.webp"
+            alt="Earth"
+            width={300}
+            height={300}
+          />
 
           <div className="flex flex-col gap-4 items-start sm:items-end mt-auto pt-8">
             <button className="px-6 py-3 rounded-full bg-black text-white hover:bg-green-700 transition">
@@ -456,23 +488,17 @@ const AboutCards = () => {
               style={{ rotate: smoothLeftRotate }}
               className="-translate-x-5 translate-y-8 z-10"
             >
-          
-  
-  <Image
-   
-             src="/leftdualphone.png"
-    alt="Left Phone"
-    width={150}
-    height={200}
-    className="drop-shadow-2xl w-20 sm:w-24 md:w-28 lg:w-36 xl:w-40 h-auto"
-  />
-
-
- 
+              <Image
+                src="/leftdualphone.png"
+                alt="Left Phone"
+                width={150}
+                height={200}
+                className="drop-shadow-2xl w-20 sm:w-24 md:w-28 lg:w-36 xl:w-40 h-auto"
+              />
             </motion.div>
 
             <Image
-                src="/middledualphone.png"
+              src="/middledualphone.png"
               alt="Center Phone"
               width={150}
               height={200}
@@ -486,7 +512,7 @@ const AboutCards = () => {
               className="translate-x-5 translate-y-8 z-10"
             >
               <Image
-               src="/rightdualphone.png"
+                src="/rightdualphone.png"
                 alt="Right Phone"
                 width={150}
                 height={200}
