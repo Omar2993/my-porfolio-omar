@@ -1,11 +1,10 @@
-
 import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import LenisProvider from "@/components/LenisProvider";
-import Navbar from '@/components/Navbar'
+import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-
+import MobileUnderConstruction from "@/components/MobileUnderConstruction";
 import { ViewTransitions } from "next-view-transitions";
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,10 +25,10 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased min-h-screen bg-[url('/bg.jpg')] bg-cover bg-center bg-fixed`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased min-h-screen bg-[url('/bg.jpg')] bg-cover bg-center bg-fixed`}
     >
-       <head>
-{/* <Script
+      <head>
+        {/* <Script
   id="scroll-restoration"
   strategy="beforeInteractive"
   dangerouslySetInnerHTML={{
@@ -62,17 +61,23 @@ export default function RootLayout({ children }) {
 /> */}
       </head>
       <body className="min-h-full flex flex-col lg:mx-14 md:mx-14 bg-white sm:mx-0">
-     <ViewTransitions>
-      <LenisProvider>
-        <Navbar/>
-<main>
-        {children}
-        </main>
-        <Footer/>
+        {/* Mobile */}
+        <div className="block md:hidden">
+          <MobileUnderConstruction />
+        </div>
 
-        </LenisProvider>
-        
-      </ViewTransitions>
+        {/* Desktop */}
+        <div className="hidden md:block">
+          <ViewTransitions>
+            <LenisProvider>
+              <Navbar />
+
+              <main>{children}</main>
+
+              <Footer />
+            </LenisProvider>
+          </ViewTransitions>
+        </div>
       </body>
     </html>
   );
