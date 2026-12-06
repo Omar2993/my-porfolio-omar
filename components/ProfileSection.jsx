@@ -1,8 +1,11 @@
-
 "use client";
 
+import AnimatedGradientText from "./AnimatedGradientText";
 import React from "react";
 import ThreeDImageCarousel from "./ThreeDImageCarousel";
+import Link from "next/link";
+import { archivoBlack } from "@/app/fonts";
+import { FaLinkedinIn, FaGithub, FaXTwitter } from "react-icons/fa6";
 
 const ProfileSection = () => {
   return (
@@ -44,8 +47,7 @@ const ProfileSection = () => {
           "
         >
           {/* Text */}
-          <div className="max-w-3xl">
-
+          <div className="w-130 ">
             {/* Small label */}
             <div className="mb-6 flex items-center gap-3 sm:mb-8">
               <span className="h-px w-8 bg-neutral-900 sm:w-10" />
@@ -63,28 +65,18 @@ const ProfileSection = () => {
                 About Me
               </span>
             </div>
-
             {/* Heading */}
             <h2
               id="about-heading"
-              className="
-                text-4xl
-                font-semibold
-                leading-[1.05]
-                tracking-[-0.04em]
-                text-neutral-950
-                sm:text-5xl
-                md:text-6xl
-                lg:text-[4.5rem]
-                xl:text-[5rem]
-              "
+              className={`${archivoBlack.className}
+               text-6xl
+              `}
             >
-              Building the bridge between{" "}
-              <span className="text-neutral-300">
-                ideas and experiences.
-              </span>
+              Building the bridge between ideas and
+              <p>
+                <AnimatedGradientText>experiences.</AnimatedGradientText>
+              </p>
             </h2>
-
             {/* Description */}
             <div
               className="
@@ -100,171 +92,56 @@ const ProfileSection = () => {
                 md:text-lg
               "
             >
-              <p>
-                I'm Parth Sharma, an engineering-driven developer who turns
-                complex technical challenges into high-speed web products.
-                I manage the entire stack with a focus on clean, reusable code
-                and seamless performance.
-              </p>
+             <p>
+  I'm Jabed Omar, a developer who turns ideas into modern,
+  high-performance web applications. I focus on writing clean,
+  reusable code and building smooth, reliable user experiences.
+</p>
 
-              <p>
-                I excel in Next.js and full-stack architecture, always
-                delivering modern solutions that actually solve problems for
-                every user.
-              </p>
+<p>
+  I work with React and Next.js, building responsive websites
+  and full-stack applications with a strong focus on
+  performance, functionality, and scalability.
+</p>
 
-              <p>
-                As the founder of Rune, I manage platforms like Rune AI and
-                Rune Hub. Building a startup ecosystem has taught me how to
-                ship products that scale.
-              </p>
+<p>
+  From personal projects to real-world applications, I enjoy
+  solving technical challenges and turning creative ideas
+  into practical digital solutions.
+</p>
 
-              <p>
-                My code is built to last, helping your startup reach the next
-                level.
-              </p>
+<p>
+  My goal is to build meaningful digital experiences that
+  help businesses grow and bring ideas to life.
+</p>
             </div>
-
             {/* Social Links */}
             <nav
               aria-label="Social media links"
-              className="
-                mt-8
-                flex
-                flex-wrap
-                gap-3
-                sm:mt-9
-              "
+              className="mt-8 flex flex-wrap gap-4 sm:mt-9"
             >
-              <a
-                href="#"
-                aria-label="Visit LinkedIn profile"
-                className="
-                  rounded-full
-                  border
-                  border-neutral-200
-                  bg-neutral-50
-                  px-5
-                  py-2.5
-                  text-sm
-                  font-medium
-                  text-neutral-500
-                  transition-all
-                  duration-300
-                  hover:border-neutral-300
-                  hover:bg-neutral-100
-                  hover:text-neutral-950
-                  focus:outline-none
-                  focus:ring-2
-                  focus:ring-neutral-900
-                  focus:ring-offset-2
-                "
-              >
-                LinkedIn ↗
+              <a href="#" aria-label="LinkedIn">
+                <FaLinkedinIn />
               </a>
 
-              <a
-                href="#"
-                aria-label="Visit GitHub profile"
-                className="
-                  rounded-full
-                  border
-                  border-neutral-200
-                  bg-neutral-50
-                  px-5
-                  py-2.5
-                  text-sm
-                  font-medium
-                  text-neutral-500
-                  transition-all
-                  duration-300
-                  hover:border-neutral-300
-                  hover:bg-neutral-100
-                  hover:text-neutral-950
-                  focus:outline-none
-                  focus:ring-2
-                  focus:ring-neutral-900
-                  focus:ring-offset-2
-                "
-              >
-                GitHub ↗
+              <a href="#" aria-label="GitHub">
+                <FaGithub />
               </a>
 
-              <a
-                href="#"
-                aria-label="Visit Twitter profile"
-                className="
-                  rounded-full
-                  border
-                  border-neutral-200
-                  bg-neutral-50
-                  px-5
-                  py-2.5
-                  text-sm
-                  font-medium
-                  text-neutral-500
-                  transition-all
-                  duration-300
-                  hover:border-neutral-300
-                  hover:bg-neutral-100
-                  hover:text-neutral-950
-                  focus:outline-none
-                  focus:ring-2
-                  focus:ring-neutral-900
-                  focus:ring-offset-2
-                "
-              >
-                Twitter ↗
+              <a href="#" aria-label="Twitter">
+                <FaXTwitter />
               </a>
             </nav>
-
             {/* CTA */}
-            <button
-              type="button"
-              className="
-                group
-                mt-9
-                inline-flex
-                items-center
-                gap-4
-                rounded-full
-                bg-neutral-950
-                px-6
-                py-3.5
-                text-sm
-                font-medium
-                text-white
-                shadow-lg
-                shadow-neutral-950/10
-                transition-all
-                duration-300
-                hover:-translate-y-0.5
-                hover:bg-neutral-800
-                hover:shadow-xl
-                sm:px-7
-              "
+            <Link
+              href="/about"
+              className="group mt-9 inline-flex items-center gap-4 rounded-full border border-neutral-200 bg-white px-6 py-3.5 text-sm font-medium text-neutral-800 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-neutral-50 hover:shadow-md"
             >
               <span>Dive in deeper</span>
-
-              <span
-                aria-hidden="true"
-                className="
-                  flex
-                  h-6
-                  w-6
-                  items-center
-                  justify-center
-                  rounded-full
-                  bg-white
-                  text-neutral-950
-                  transition-transform
-                  duration-300
-                  group-hover:rotate-45
-                "
-              >
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-neutral-100 transition-transform duration-300 group-hover:rotate-45">
                 ↗
               </span>
-            </button>
+            </Link>
           </div>
 
           {/* 3D Image */}
@@ -277,8 +154,6 @@ const ProfileSection = () => {
               sm:p-4
             "
           >
-         
-
             <div className="h-full min-h-[294px] w-full sm:min-h-[368px] lg:min-h-[468px]">
               <ThreeDImageCarousel />
             </div>

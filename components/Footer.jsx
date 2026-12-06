@@ -191,7 +191,7 @@ const Footer = () => {
             sm:text-left
           "
         >
-          © 2026 PARTH SHARMA. ALL RIGHTS RESERVED.
+          © 2026 JAVED OMAR. ALL RIGHTS RESERVED.
         </p>
 
 

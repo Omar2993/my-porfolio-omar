@@ -8,7 +8,7 @@ const ThreeDRotation = () => {
         <div className="box box1">
           
           <Image
-            src="/cube.jpeg"
+            src="/me.jpg"
             alt="Project showcase"
             fill
             priority
@@ -19,7 +19,7 @@ const ThreeDRotation = () => {
         <div className="box box2">
           
           <Image
-            src="/cube.jpeg"
+            src="/me2.jpg"
             alt="Project showcase"
             fill
             priority
@@ -30,7 +30,7 @@ const ThreeDRotation = () => {
         <div className="box box3">
           
           <Image
-            src="/cube.jpeg"
+            src="/me3.jpg"
             alt="Project showcase"
             fill
             priority

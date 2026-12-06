@@ -43,7 +43,7 @@ const LastWord = () => {
               className="
                 text-4xl
                 sm:text-5xl
-                md:text-6xl
+                md:text-8xl
                 font-bold
                 leading-tight
               "
@@ -57,13 +57,13 @@ const LastWord = () => {
               mt-3
               text-4xl
               sm:text-5xl
-              md:text-6xl
+              md:text-8xl
               lg:text-7xl
               font-bold
               leading-tight
             "
           >
-            something <span className="text-gray-400">real.</span>
+            <span className="text-[#737373]">something real.</span>
           </h2>
         </div>
 

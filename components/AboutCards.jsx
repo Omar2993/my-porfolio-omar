@@ -68,7 +68,7 @@ const AboutCards = () => {
       absolute
       left-1/2
       -translate-x-1/2
-      top-107
+      top-100
       w-[320px]
       h-8
       bg-white
@@ -264,10 +264,14 @@ const AboutCards = () => {
               <h1 className={`${greatVibes.className} text-5xl  opacity-55`}>
                 you can feel
               </h1>
-
-              <p className="text-gray-600 mt-4 max-w-md">
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-              </p>
+             <p className="group relative mt-4 h-14 max-w-md overflow-hidden text-gray-600">
+  <span className="absolute inset-0 transition-transform duration-500 group-hover:-translate-y-full">
+    I sweat spacing, timing, and feedback — the tiny stuff.
+  </span>
+  <span className="absolute inset-0 translate-y-full transition-transform duration-500 group-hover:translate-y-0">
+    I strive to create digital experiences that feel organic and human, where every pixel has a purpose.
+  </span>
+</p>
             </div>
 
             {/* Right Side */}
@@ -374,13 +378,13 @@ const AboutCards = () => {
                       <span className="absolute inset-0 animate-[ping_1.6s_cubic-bezier(0,0,0.2,1)_infinite] rounded-full bg-[#9ee92e] opacity-75 scale-150" />
                       <span className="relative h-[10px] w-[10px] rounded-full bg-[#96dd2a]" />
                     </span>
-                
-                  <h2 className="text-sm sm:text-xs font-semibold">
-                    Available for
-                    <br />
-                    work
-                  </h2>
-                    </div>
+
+                    <h2 className="text-sm sm:text-xs font-semibold">
+                      Available for
+                      <br />
+                      work
+                    </h2>
+                  </div>
                 </div>
               </div>
               {/* Main SEO Heading */}
